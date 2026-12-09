@@ -1,0 +1,14 @@
+Vídeos de apresentação: Projeto Final AOC 2026
+
+Introdução e visão geral do projeto:
+https://youtu.be/TZf0PLNFCv8
+
+Parte Misael (ponte entre android e assembly):
+https://youtu.be/XVj4BRxO0e4
+
+Parte João (lógica do jogo - assembly):
+	- Inspiração: https://youtu.be/_X5f5B2KtDo
+	- Lógica: https://youtu.be/2y3_uwgyMsM
+
+Parte Pedro (renderização - assembly):
+https://youtu.be/qm8J8IHmlos
